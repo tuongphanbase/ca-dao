@@ -10,6 +10,7 @@ và mục "Câu hôm nay" trên trang luôn là một câu.
 """
 import datetime
 import html
+import unicodedata
 import json
 import os
 import sys
@@ -25,6 +26,10 @@ LAST_EMAIL_FILE = os.path.join(HERE, "latest.json")
 SITE_URL = os.environ.get("SITE_URL") or "https://tuongphanbase.github.io/ca-dao/"
 SENDER_NAME = "Ca dao mỗi ngày"
 TZ = ZoneInfo(os.environ.get("TIMEZONE") or "Asia/Ho_Chi_Minh")
+
+
+# Phông có đủ chữ tiếng Việt trên Windows, macOS, Android, iOS.
+FONT = "'Times New Roman',Times,'Noto Serif','Liberation Serif',serif"
 
 
 def today(now=None):
@@ -48,7 +53,9 @@ def compose(data, day):
 
     e = html.escape
     parts = [
-        '<div style="font-family:Georgia,serif;font-size:18px;line-height:1.6">',
+        # Không dùng Georgia: bản Georgia trên Windows thiếu chữ có hai dấu (ấ, ồ, ế...),
+        # Gmail hiện dấu thanh rời ra ("Mấ´t").
+        f'<div style="font-family:{FONT};font-size:18px;line-height:1.6">',
         f'<p style="font-size:22px">{e(m["cau"]).replace(chr(10), "<br>")}</p>',
         f'<p style="color:#555">{e(kind)} · {e(topic)}</p>',
     ]
@@ -57,7 +64,8 @@ def compose(data, day):
     if m.get("ghi_chu"):
         parts.append(f'<p style="color:#555">Dị bản: {e(m["ghi_chu"])}</p>')
     parts.append(f'<p><a href="{e(SITE_URL)}">Tra cứu thêm</a> · <a href="{e(game)}">Chơi đoán vế sau</a></p></div>')
-    return {"id": m["id"], "subject": subject, "text": "\n".join(text) + "\n", "html": "\n".join(parts)}
+    nfc = lambda v: unicodedata.normalize("NFC", v)
+    return {"id": m["id"], "subject": nfc(subject), "text": nfc("\n".join(text) + "\n"), "html": nfc("\n".join(parts))}
 
 
 def cmd_generate(now=None):

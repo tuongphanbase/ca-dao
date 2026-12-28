@@ -47,3 +47,12 @@ class DataTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NfcTest(unittest.TestCase):
+    def test_text_files_are_nfc(self):
+        import unicodedata
+        for name in ("data/cadao.json", "data.js", "index.html", "doan.html", "cadao_emailer.py"):
+            with open(os.path.join(ROOT, name), encoding="utf-8") as f:
+                s = f.read()
+            self.assertEqual(s, unicodedata.normalize("NFC", s), f"{name} có chữ tách dấu")

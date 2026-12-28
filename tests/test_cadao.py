@@ -68,6 +68,19 @@ class EmailTest(unittest.TestCase):
             with open(os.path.join(tmp, "latest.json"), encoding="utf-8") as f:
                 self.assertEqual(json.load(f)["id"], item["id"])
 
+    def test_email_text_is_nfc_and_font_has_vietnamese(self):
+        import unicodedata
+        data = cadao.load()
+        start = datetime.date(2026, 12, 28)
+        for i in range(len(data["cau"])):  # one full cycle covers every saying
+            mail = cadao_emailer.compose(data, start + datetime.timedelta(days=i))
+            for key in ("subject", "text", "html"):
+                v = mail[key]
+                self.assertEqual(v, unicodedata.normalize("NFC", v), key)
+                self.assertFalse(any(0x300 <= ord(c) <= 0x36F for c in v), f"dấu rời trong {key} của {mail['id']}")
+            self.assertNotIn("Georgia", mail["html"], "Georgia trên Windows thiếu chữ hai dấu (ấ, ồ...)")
+            self.assertIn("Times New Roman", mail["html"])
+
     def test_send_without_secrets_exits(self):
         with mock.patch.dict(os.environ, {"GMAIL_ADDRESS": "", "GMAIL_APP_PASSWORD": "", "CA_DAO_RECIPIENT": ""}), \
              self.assertRaises(SystemExit):
