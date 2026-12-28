@@ -1,0 +1,79 @@
+name: Send Ca Dao
+
+on:
+  schedule:
+    # Từ 23:07 UTC = 6:07 sáng giờ Việt Nam (UTC+7). GitHub hay chạy lịch trễ
+    # hoặc bỏ lượt, nên liệt kê vài giờ buổi sáng; lượt đầu tiên từ 6:00 gửi
+    # email, state/daily_done.json làm các lượt sau trong ngày bỏ qua.
+    - cron: "7 23 * * *"
+    - cron: "37 23 * * *"
+    - cron: "7 0 * * *"
+    - cron: "37 0 * * *"
+    - cron: "7 1 * * *"
+  workflow_dispatch: {}   # chạy tay từ tab Actions
+
+permissions:
+  contents: write   # commit state/daily_done.json và latest.json
+
+concurrency:
+  group: send-ca-dao
+  cancel-in-progress: false
+
+jobs:
+  send-ca-dao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # Chưa có secrets Gmail thì bước Send bỏ qua (kèm cảnh báo), không báo lỗi.
+      HAS_GMAIL: ${{ secrets.GMAIL_ADDRESS != '' && secrets.GMAIL_APP_PASSWORD != '' && secrets.CA_DAO_RECIPIENT != '' }}
+      TIMEZONE: "Asia/Ho_Chi_Minh"
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Is today's email due?
+        id: due
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python -c "import botkit; botkit.github_output_daily_due(6)"
+          else
+            echo "due=true" >> "$GITHUB_OUTPUT"   # chạy tay thì luôn chạy
+          fi
+
+      - name: Generate email
+        if: steps.due.outputs.due == 'true'
+        run: python cadao_emailer.py generate
+
+      - name: Warn that the Gmail secrets are missing
+        if: steps.due.outputs.due == 'true' && env.HAS_GMAIL != 'true'
+        run: echo "::warning::GMAIL_ADDRESS / GMAIL_APP_PASSWORD / CA_DAO_RECIPIENT secrets are not set, so no email was sent. Add them in Settings -> Secrets and variables -> Actions."
+
+      - name: Send email
+        if: steps.due.outputs.due == 'true' && env.HAS_GMAIL == 'true'
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          CA_DAO_RECIPIENT: ${{ secrets.CA_DAO_RECIPIENT }}
+        run: python cadao_emailer.py send
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for f in latest.json state/daily_done.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Update ca dao state [skip ci]"
+            git pull -q --rebase origin "$GITHUB_REF_NAME"
+            git push -q origin "HEAD:$GITHUB_REF_NAME"
+          fi

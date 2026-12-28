@@ -1,0 +1,1277 @@
+{
+ "ghi_chu_nguon": "Ca dao, tục ngữ, đồng dao dân gian Việt Nam, truyền miệng, không có tác giả, thuộc phạm vi công cộng. Lời chép theo cách đọc phổ biến; chưa đối chiếu từng câu với một sách in. Câu có di_ban=true có nhiều bản khác nhau, xem ghi_chu. Phần nghia là lời giải thích ngắn của người soạn repo này, không phải lời gốc.",
+ "loai": {
+  "tuc-ngu": "Tục ngữ",
+  "ca-dao": "Ca dao",
+  "dong-dao": "Đồng dao"
+ },
+ "chu_de": {
+  "gia-dinh": "Gia đình",
+  "tinh-yeu": "Tình yêu đôi lứa",
+  "que-huong": "Quê hương đất nước",
+  "lao-dong": "Lao động, nhà nông",
+  "thoi-tiet": "Thời tiết",
+  "hoc-hanh": "Học hành, ý chí",
+  "dao-duc": "Đạo đức, cách sống",
+  "doan-ket": "Đoàn kết, láng giềng",
+  "thuong-nguoi": "Thương người",
+  "an-uong": "Ăn uống",
+  "than-phan": "Thân phận",
+  "cham-biem": "Châm biếm, phê phán",
+  "tre-em": "Đồng dao trẻ em"
+ },
+ "cau": [
+  {
+   "id": "cd001",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Ăn quả nhớ kẻ trồng cây.",
+   "ve_dau": "Ăn quả",
+   "nghia": "Hưởng thành quả thì phải nhớ ơn người làm ra nó."
+  },
+  {
+   "id": "cd002",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Uống nước nhớ nguồn.",
+   "ve_dau": "Uống nước",
+   "nghia": "Biết ơn cội nguồn, người đi trước."
+  },
+  {
+   "id": "cd003",
+   "loai": "tuc-ngu",
+   "chu_de": "hoc-hanh",
+   "cau": "Có công mài sắt, có ngày nên kim.",
+   "ve_dau": "Có công mài sắt,",
+   "nghia": "Kiên trì thì việc khó mấy cũng xong."
+  },
+  {
+   "id": "cd004",
+   "loai": "tuc-ngu",
+   "chu_de": "doan-ket",
+   "cau": "Một con ngựa đau, cả tàu bỏ cỏ.",
+   "ve_dau": "Một con ngựa đau,",
+   "nghia": "Một người gặp nạn, cả tập thể cùng lo."
+  },
+  {
+   "id": "cd005",
+   "loai": "ca-dao",
+   "chu_de": "doan-ket",
+   "cau": "Một cây làm chẳng nên non\nBa cây chụm lại nên hòn núi cao.",
+   "ve_dau": "Một cây làm chẳng nên non",
+   "nghia": "Nhiều người góp sức mới làm được việc lớn."
+  },
+  {
+   "id": "cd006",
+   "loai": "tuc-ngu",
+   "chu_de": "thuong-nguoi",
+   "cau": "Lá lành đùm lá rách.",
+   "ve_dau": "Lá lành",
+   "nghia": "Người khá giả giúp người khó khăn."
+  },
+  {
+   "id": "cd007",
+   "loai": "ca-dao",
+   "chu_de": "thuong-nguoi",
+   "cau": "Nhiễu điều phủ lấy giá gương\nNgười trong một nước phải thương nhau cùng.",
+   "ve_dau": "Nhiễu điều phủ lấy giá gương",
+   "nghia": "Người cùng một nước phải che chở, thương yêu nhau."
+  },
+  {
+   "id": "cd008",
+   "loai": "ca-dao",
+   "chu_de": "doan-ket",
+   "cau": "Bầu ơi thương lấy bí cùng\nTuy rằng khác giống nhưng chung một giàn.",
+   "ve_dau": "Bầu ơi thương lấy bí cùng",
+   "nghia": "Khác nhau nhưng sống chung thì phải đùm bọc nhau."
+  },
+  {
+   "id": "cd009",
+   "loai": "ca-dao",
+   "chu_de": "gia-dinh",
+   "cau": "Công cha như núi Thái Sơn\nNghĩa mẹ như nước trong nguồn chảy ra\nMột lòng thờ mẹ kính cha\nCho tròn chữ hiếu mới là đạo con.",
+   "ve_dau": "Công cha như núi Thái Sơn\nNghĩa mẹ như nước trong nguồn chảy ra",
+   "nghia": "Ơn cha mẹ rất lớn, con phải giữ trọn đạo hiếu.",
+   "ghi_chu": "Dòng 3 có bản chép \"Một lòng thờ mẹ kính cha\", có bản \"Một lòng thờ kính mẹ cha\".",
+   "di_ban": true
+  },
+  {
+   "id": "cd010",
+   "loai": "ca-dao",
+   "chu_de": "gia-dinh",
+   "cau": "Anh em như thể tay chân\nRách lành đùm bọc, dở hay đỡ đần.",
+   "ve_dau": "Anh em như thể tay chân",
+   "nghia": "Anh em ruột thịt phải luôn giúp đỡ nhau."
+  },
+  {
+   "id": "cd011",
+   "loai": "tuc-ngu",
+   "chu_de": "gia-dinh",
+   "cau": "Chim có tổ, người có tông.",
+   "ve_dau": "Chim có tổ,",
+   "nghia": "Ai cũng có gốc gác, tổ tiên của mình."
+  },
+  {
+   "id": "cd012",
+   "loai": "tuc-ngu",
+   "chu_de": "gia-dinh",
+   "cau": "Con có cha như nhà có nóc.",
+   "ve_dau": "Con có cha",
+   "nghia": "Người cha là chỗ dựa che chở cho con."
+  },
+  {
+   "id": "cd013",
+   "loai": "tuc-ngu",
+   "chu_de": "gia-dinh",
+   "cau": "Máu chảy ruột mềm.",
+   "ve_dau": "Máu chảy",
+   "nghia": "Người thân gặp nạn thì mình cũng đau lòng."
+  },
+  {
+   "id": "cd014",
+   "loai": "tuc-ngu",
+   "chu_de": "gia-dinh",
+   "cau": "Một giọt máu đào hơn ao nước lã.",
+   "ve_dau": "Một giọt máu đào",
+   "nghia": "Tình ruột thịt quý hơn quan hệ người dưng."
+  },
+  {
+   "id": "cd015",
+   "loai": "ca-dao",
+   "chu_de": "gia-dinh",
+   "cau": "Cá không ăn muối cá ươn\nCon cãi cha mẹ trăm đường con hư.",
+   "ve_dau": "Cá không ăn muối cá ươn",
+   "nghia": "Con không nghe lời cha mẹ dễ hư hỏng."
+  },
+  {
+   "id": "cd016",
+   "loai": "tuc-ngu",
+   "chu_de": "hoc-hanh",
+   "cau": "Không thầy đố mày làm nên.",
+   "ve_dau": "Không thầy",
+   "nghia": "Muốn thành người phải có thầy dạy."
+  },
+  {
+   "id": "cd017",
+   "loai": "ca-dao",
+   "chu_de": "hoc-hanh",
+   "cau": "Muốn sang thì bắc cầu kiều\nMuốn con hay chữ thì yêu lấy thầy.",
+   "ve_dau": "Muốn sang thì bắc cầu kiều",
+   "nghia": "Muốn con học giỏi thì phải quý trọng thầy."
+  },
+  {
+   "id": "cd018",
+   "loai": "tuc-ngu",
+   "chu_de": "hoc-hanh",
+   "cau": "Học ăn, học nói, học gói, học mở.",
+   "ve_dau": "Học ăn, học nói,",
+   "nghia": "Việc nhỏ trong đời sống cũng phải học cho khéo."
+  },
+  {
+   "id": "cd019",
+   "loai": "tuc-ngu",
+   "chu_de": "hoc-hanh",
+   "cau": "Đi một ngày đàng, học một sàng khôn.",
+   "ve_dau": "Đi một ngày đàng,",
+   "nghia": "Đi nhiều nơi thì học được nhiều điều."
+  },
+  {
+   "id": "cd020",
+   "loai": "tuc-ngu",
+   "chu_de": "hoc-hanh",
+   "cau": "Học thầy không tày học bạn.",
+   "ve_dau": "Học thầy",
+   "nghia": "Học từ bạn bè cũng quý không kém học thầy."
+  },
+  {
+   "id": "cd021",
+   "loai": "tuc-ngu",
+   "chu_de": "hoc-hanh",
+   "cau": "Tiên học lễ, hậu học văn.",
+   "ve_dau": "Tiên học lễ,",
+   "nghia": "Học cách cư xử trước, học chữ sau."
+  },
+  {
+   "id": "cd022",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Gần mực thì đen, gần đèn thì rạng.",
+   "ve_dau": "Gần mực thì đen,",
+   "nghia": "Chơi với ai thì dễ nhiễm tính người đó."
+  },
+  {
+   "id": "cd023",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Tốt gỗ hơn tốt nước sơn.",
+   "ve_dau": "Tốt gỗ",
+   "nghia": "Phẩm chất bên trong quý hơn vẻ ngoài."
+  },
+  {
+   "id": "cd024",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Đói cho sạch, rách cho thơm.",
+   "ve_dau": "Đói cho sạch,",
+   "nghia": "Nghèo khó vẫn giữ mình trong sạch."
+  },
+  {
+   "id": "cd025",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Giấy rách phải giữ lấy lề.",
+   "ve_dau": "Giấy rách",
+   "nghia": "Hoàn cảnh khó khăn vẫn giữ nề nếp."
+  },
+  {
+   "id": "cd026",
+   "loai": "tuc-ngu",
+   "chu_de": "thuong-nguoi",
+   "cau": "Thương người như thể thương thân.",
+   "ve_dau": "Thương người",
+   "nghia": "Thương người khác như thương chính mình."
+  },
+  {
+   "id": "cd027",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Ở hiền gặp lành.",
+   "ve_dau": "Ở hiền",
+   "nghia": "Sống tốt thì gặp điều tốt."
+  },
+  {
+   "id": "cd028",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Gieo gió gặt bão.",
+   "ve_dau": "Gieo gió",
+   "nghia": "Làm điều xấu thì nhận hậu quả lớn hơn."
+  },
+  {
+   "id": "cd029",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Ăn cây nào rào cây ấy.",
+   "ve_dau": "Ăn cây nào",
+   "nghia": "Được ai giúp thì giữ gìn cho người ấy."
+  },
+  {
+   "id": "cd030",
+   "loai": "ca-dao",
+   "chu_de": "gia-dinh",
+   "cau": "Uốn cây từ thuở còn non\nDạy con từ thuở con còn bi bô.",
+   "ve_dau": "Uốn cây từ thuở còn non",
+   "nghia": "Dạy con phải dạy từ khi còn nhỏ."
+  },
+  {
+   "id": "cd031",
+   "loai": "ca-dao",
+   "chu_de": "dao-duc",
+   "cau": "Lời nói chẳng mất tiền mua\nLựa lời mà nói cho vừa lòng nhau.",
+   "ve_dau": "Lời nói chẳng mất tiền mua",
+   "nghia": "Nói năng nên chọn lời cho dễ nghe."
+  },
+  {
+   "id": "cd032",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Một điều nhịn, chín điều lành.",
+   "ve_dau": "Một điều nhịn,",
+   "nghia": "Biết nhường nhịn thì tránh được nhiều chuyện."
+  },
+  {
+   "id": "cd033",
+   "loai": "tuc-ngu",
+   "chu_de": "hoc-hanh",
+   "cau": "Nước chảy đá mòn.",
+   "ve_dau": "Nước chảy",
+   "nghia": "Bền bỉ lâu ngày thì việc khó cũng xong."
+  },
+  {
+   "id": "cd034",
+   "loai": "tuc-ngu",
+   "chu_de": "lao-dong",
+   "cau": "Kiến tha lâu cũng đầy tổ.",
+   "ve_dau": "Kiến tha lâu",
+   "nghia": "Góp nhặt từng chút lâu dần thành nhiều."
+  },
+  {
+   "id": "cd035",
+   "loai": "tuc-ngu",
+   "chu_de": "hoc-hanh",
+   "cau": "Có chí thì nên.",
+   "ve_dau": "Có chí",
+   "nghia": "Có ý chí thì sẽ thành công."
+  },
+  {
+   "id": "cd036",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Ăn có nhai, nói có nghĩ.",
+   "ve_dau": "Ăn có nhai,",
+   "nghia": "Nói gì cũng phải suy nghĩ trước."
+  },
+  {
+   "id": "cd037",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Cái nết đánh chết cái đẹp.",
+   "ve_dau": "Cái nết",
+   "nghia": "Tính nết tốt quý hơn nhan sắc."
+  },
+  {
+   "id": "cd038",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Người đẹp vì lụa, lúa tốt vì phân.",
+   "ve_dau": "Người đẹp vì lụa,",
+   "nghia": "Ăn mặc đẹp làm người thêm xinh, như phân làm lúa tốt."
+  },
+  {
+   "id": "cd039",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Một mặt người bằng mười mặt của.",
+   "ve_dau": "Một mặt người",
+   "nghia": "Con người quý hơn của cải."
+  },
+  {
+   "id": "cd040",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Của bền tại người.",
+   "ve_dau": "Của bền",
+   "nghia": "Đồ dùng bền hay không là do người giữ gìn."
+  },
+  {
+   "id": "cd041",
+   "loai": "tuc-ngu",
+   "chu_de": "lao-dong",
+   "cau": "Tấc đất tấc vàng.",
+   "ve_dau": "Tấc đất",
+   "nghia": "Đất đai rất quý."
+  },
+  {
+   "id": "cd042",
+   "loai": "tuc-ngu",
+   "chu_de": "lao-dong",
+   "cau": "Nhất nước, nhì phân, tam cần, tứ giống.",
+   "ve_dau": "Nhất nước, nhì phân,",
+   "nghia": "Bốn điều quan trọng của nghề trồng lúa theo thứ tự."
+  },
+  {
+   "id": "cd043",
+   "loai": "ca-dao",
+   "chu_de": "lao-dong",
+   "cau": "Cày đồng đang buổi ban trưa\nMồ hôi thánh thót như mưa ruộng cày\nAi ơi bưng bát cơm đầy\nDẻo thơm một hạt, đắng cay muôn phần.",
+   "ve_dau": "Cày đồng đang buổi ban trưa\nMồ hôi thánh thót như mưa ruộng cày",
+   "nghia": "Mỗi hạt cơm là công sức vất vả của người làm ruộng."
+  },
+  {
+   "id": "cd044",
+   "loai": "ca-dao",
+   "chu_de": "lao-dong",
+   "cau": "Trâu ơi ta bảo trâu này\nTrâu ra ngoài ruộng trâu cày với ta\nCấy cày vốn nghiệp nông gia\nTa đây trâu đấy ai mà quản công.",
+   "ve_dau": "Trâu ơi ta bảo trâu này\nTrâu ra ngoài ruộng trâu cày với ta",
+   "nghia": "Người nông dân coi con trâu như bạn cùng làm."
+  },
+  {
+   "id": "cd045",
+   "loai": "tuc-ngu",
+   "chu_de": "lao-dong",
+   "cau": "Con trâu là đầu cơ nghiệp.",
+   "ve_dau": "Con trâu",
+   "nghia": "Với nhà nông, con trâu là tài sản quý nhất."
+  },
+  {
+   "id": "cd046",
+   "loai": "tuc-ngu",
+   "chu_de": "lao-dong",
+   "cau": "Ruộng sâu, trâu nái.",
+   "ve_dau": "Ruộng sâu,",
+   "nghia": "Ruộng tốt và trâu cái đẻ được là của quý nhà nông."
+  },
+  {
+   "id": "cd047",
+   "loai": "tuc-ngu",
+   "chu_de": "lao-dong",
+   "cau": "Làm ruộng ăn cơm nằm, chăn tằm ăn cơm đứng.",
+   "ve_dau": "Làm ruộng ăn cơm nằm,",
+   "nghia": "Nghề nuôi tằm vất vả, không lúc nào được nghỉ."
+  },
+  {
+   "id": "cd048",
+   "loai": "tuc-ngu",
+   "chu_de": "lao-dong",
+   "cau": "Tay làm hàm nhai, tay quai miệng trễ.",
+   "ve_dau": "Tay làm hàm nhai,",
+   "nghia": "Có làm mới có ăn, lười thì đói."
+  },
+  {
+   "id": "cd049",
+   "loai": "ca-dao",
+   "chu_de": "lao-dong",
+   "cau": "Có làm thì mới có ăn\nKhông dưng ai dễ mang phần đến cho.",
+   "ve_dau": "Có làm thì mới có ăn",
+   "nghia": "Muốn có ăn phải tự làm, không ai cho không."
+  },
+  {
+   "id": "cd050",
+   "loai": "tuc-ngu",
+   "chu_de": "lao-dong",
+   "cau": "Ăn chắc mặc bền.",
+   "ve_dau": "Ăn chắc",
+   "nghia": "Chọn cái thiết thực, bền lâu hơn cái hào nhoáng."
+  },
+  {
+   "id": "cd051",
+   "loai": "ca-dao",
+   "chu_de": "lao-dong",
+   "cau": "Rủ nhau đi cấy đi cày\nBây giờ khó nhọc có ngày phong lưu.",
+   "ve_dau": "Rủ nhau đi cấy đi cày",
+   "nghia": "Chịu khó hôm nay thì mai sau được sung sướng."
+  },
+  {
+   "id": "cd052",
+   "loai": "ca-dao",
+   "chu_de": "lao-dong",
+   "cau": "Ai ơi chớ bỏ ruộng hoang\nBao nhiêu tấc đất tấc vàng bấy nhiêu.",
+   "ve_dau": "Ai ơi chớ bỏ ruộng hoang",
+   "nghia": "Đừng để phí đất, đất là vàng.",
+   "ghi_chu": "Có bản chép \"Ai ơi đừng bỏ ruộng hoang\".",
+   "di_ban": true
+  },
+  {
+   "id": "cd053",
+   "loai": "ca-dao",
+   "chu_de": "lao-dong",
+   "cau": "Bao giờ cây lúa còn bông\nThì còn ngọn cỏ ngoài đồng trâu ăn.",
+   "ve_dau": "Bao giờ cây lúa còn bông",
+   "nghia": "Người với trâu cùng nương nhau mà sống."
+  },
+  {
+   "id": "cd054",
+   "loai": "tuc-ngu",
+   "chu_de": "lao-dong",
+   "cau": "Một nghề cho chín còn hơn chín nghề.",
+   "ve_dau": "Một nghề cho chín",
+   "nghia": "Giỏi hẳn một nghề hơn biết sơ nhiều nghề."
+  },
+  {
+   "id": "cd055",
+   "loai": "tuc-ngu",
+   "chu_de": "lao-dong",
+   "cau": "Trăm hay không bằng tay quen.",
+   "ve_dau": "Trăm hay",
+   "nghia": "Làm nhiều thành thạo quý hơn biết lý thuyết."
+  },
+  {
+   "id": "cd056",
+   "loai": "ca-dao",
+   "chu_de": "thoi-tiet",
+   "cau": "Chuồn chuồn bay thấp thì mưa\nBay cao thì nắng, bay vừa thì râm.",
+   "ve_dau": "Chuồn chuồn bay thấp thì mưa",
+   "nghia": "Xem chuồn chuồn bay mà đoán thời tiết."
+  },
+  {
+   "id": "cd057",
+   "loai": "tuc-ngu",
+   "chu_de": "thoi-tiet",
+   "cau": "Ráng mỡ gà, có nhà thì giữ.",
+   "ve_dau": "Ráng mỡ gà,",
+   "nghia": "Trời có ráng vàng như mỡ gà là sắp có gió bão."
+  },
+  {
+   "id": "cd058",
+   "loai": "tuc-ngu",
+   "chu_de": "thoi-tiet",
+   "cau": "Tháng bảy kiến bò, chỉ lo lại lụt.",
+   "ve_dau": "Tháng bảy kiến bò,",
+   "nghia": "Tháng bảy thấy kiến bò lên cao là sắp lụt."
+  },
+  {
+   "id": "cd059",
+   "loai": "tuc-ngu",
+   "chu_de": "thoi-tiet",
+   "cau": "Mau sao thì nắng, vắng sao thì mưa.",
+   "ve_dau": "Mau sao thì nắng,",
+   "nghia": "Đêm nhiều sao thì mai nắng, ít sao thì mưa."
+  },
+  {
+   "id": "cd060",
+   "loai": "ca-dao",
+   "chu_de": "thoi-tiet",
+   "cau": "Đêm tháng năm chưa nằm đã sáng\nNgày tháng mười chưa cười đã tối.",
+   "ve_dau": "Đêm tháng năm chưa nằm đã sáng",
+   "nghia": "Tháng năm âm lịch đêm ngắn, tháng mười ngày ngắn."
+  },
+  {
+   "id": "cd061",
+   "loai": "tuc-ngu",
+   "chu_de": "thoi-tiet",
+   "cau": "Trăng quầng thì hạn, trăng tán thì mưa.",
+   "ve_dau": "Trăng quầng thì hạn,",
+   "nghia": "Nhìn vầng sáng quanh mặt trăng mà đoán nắng mưa."
+  },
+  {
+   "id": "cd062",
+   "loai": "tuc-ngu",
+   "chu_de": "thoi-tiet",
+   "cau": "Nắng tốt dưa, mưa tốt lúa.",
+   "ve_dau": "Nắng tốt dưa,",
+   "nghia": "Mỗi thứ cây hợp một kiểu trời."
+  },
+  {
+   "id": "cd063",
+   "loai": "tuc-ngu",
+   "chu_de": "thoi-tiet",
+   "cau": "Được mùa lúa, úa mùa cau.",
+   "ve_dau": "Được mùa lúa,",
+   "nghia": "Năm lúa tốt thì cau thường kém."
+  },
+  {
+   "id": "cd064",
+   "loai": "ca-dao",
+   "chu_de": "thoi-tiet",
+   "cau": "Lúa chiêm lấp ló đầu bờ\nHễ nghe tiếng sấm phất cờ mà lên.",
+   "ve_dau": "Lúa chiêm lấp ló đầu bờ",
+   "nghia": "Sấm đầu mùa mang mưa, lúa chiêm lớn nhanh."
+  },
+  {
+   "id": "cd065",
+   "loai": "ca-dao",
+   "chu_de": "lao-dong",
+   "cau": "Tháng chạp là tháng trồng khoai\nTháng giêng trồng đậu, tháng hai trồng cà.",
+   "ve_dau": "Tháng chạp là tháng trồng khoai",
+   "nghia": "Lịch trồng cây của nhà nông theo tháng âm lịch.",
+   "ghi_chu": "Có bản khác: \"Tháng giêng là tháng ăn chơi / Tháng hai trồng đậu, trồng khoai, trồng cà\".",
+   "di_ban": true
+  },
+  {
+   "id": "cd066",
+   "loai": "ca-dao",
+   "chu_de": "que-huong",
+   "cau": "Đường vô xứ Nghệ quanh quanh\nNon xanh nước biếc như tranh họa đồ.",
+   "ve_dau": "Đường vô xứ Nghệ quanh quanh",
+   "nghia": "Khen cảnh đẹp xứ Nghệ.",
+   "ghi_chu": "Có bản thêm hai dòng \"Ai vô xứ Nghệ thì vô\".",
+   "di_ban": true
+  },
+  {
+   "id": "cd067",
+   "loai": "ca-dao",
+   "chu_de": "que-huong",
+   "cau": "Gió đưa cành trúc la đà\nTiếng chuông Trấn Vũ, canh gà Thọ Xương\nMịt mù khói tỏa ngàn sương\nNhịp chày Yên Thái, mặt gương Tây Hồ.",
+   "ve_dau": "Gió đưa cành trúc la đà\nTiếng chuông Trấn Vũ, canh gà Thọ Xương",
+   "nghia": "Cảnh Thăng Long xưa quanh Hồ Tây lúc sớm mai.",
+   "ghi_chu": "\"Trấn Vũ\" có nơi chép \"Trấn Võ\".",
+   "di_ban": true
+  },
+  {
+   "id": "cd068",
+   "loai": "ca-dao",
+   "chu_de": "que-huong",
+   "cau": "Rủ nhau xem cảnh Kiếm Hồ\nXem cầu Thê Húc, xem chùa Ngọc Sơn\nĐài Nghiên, Tháp Bút chưa mòn\nHỏi ai gây dựng nên non nước này?",
+   "ve_dau": "Rủ nhau xem cảnh Kiếm Hồ\nXem cầu Thê Húc, xem chùa Ngọc Sơn",
+   "nghia": "Cảnh Hồ Gươm, nhắc người xem nhớ công dựng nước."
+  },
+  {
+   "id": "cd069",
+   "loai": "ca-dao",
+   "chu_de": "que-huong",
+   "cau": "Đồng Đăng có phố Kỳ Lừa\nCó nàng Tô Thị, có chùa Tam Thanh.",
+   "ve_dau": "Đồng Đăng có phố Kỳ Lừa",
+   "nghia": "Những cảnh nổi tiếng của xứ Lạng."
+  },
+  {
+   "id": "cd070",
+   "loai": "ca-dao",
+   "chu_de": "que-huong",
+   "cau": "Dù ai đi ngược về xuôi\nNhớ ngày giỗ Tổ mùng mười tháng ba.",
+   "ve_dau": "Dù ai đi ngược về xuôi",
+   "nghia": "Nhắc mọi người nhớ ngày giỗ Tổ Hùng Vương."
+  },
+  {
+   "id": "cd071",
+   "loai": "ca-dao",
+   "chu_de": "que-huong",
+   "cau": "Đứng bên ni đồng, ngó bên tê đồng, mênh mông bát ngát\nĐứng bên tê đồng, ngó bên ni đồng, bát ngát mênh mông\nThân em như chẽn lúa đòng đòng\nPhất phơ dưới ngọn nắng hồng ban mai.",
+   "ve_dau": "Đứng bên ni đồng, ngó bên tê đồng, mênh mông bát ngát\nĐứng bên tê đồng, ngó bên ni đồng, bát ngát mênh mông",
+   "nghia": "Cánh đồng rộng và cô gái trẻ tươi như lúa đang thì con gái."
+  },
+  {
+   "id": "cd072",
+   "loai": "ca-dao",
+   "chu_de": "que-huong",
+   "cau": "Anh đi anh nhớ quê nhà\nNhớ canh rau muống, nhớ cà dầm tương\nNhớ ai dãi nắng dầm sương\nNhớ ai tát nước bên đường hôm nao.",
+   "ve_dau": "Anh đi anh nhớ quê nhà\nNhớ canh rau muống, nhớ cà dầm tương",
+   "nghia": "Đi xa nhớ món ăn quê và nhớ người thương."
+  },
+  {
+   "id": "cd073",
+   "loai": "ca-dao",
+   "chu_de": "que-huong",
+   "cau": "Nhà Bè nước chảy chia hai\nAi về Gia Định, Đồng Nai thì về.",
+   "ve_dau": "Nhà Bè nước chảy chia hai",
+   "nghia": "Nơi sông chia hai ngả của đất Gia Định xưa."
+  },
+  {
+   "id": "cd074",
+   "loai": "ca-dao",
+   "chu_de": "que-huong",
+   "cau": "Ai về Bình Định mà coi\nCon gái Bình Định bỏ roi đi quyền.",
+   "ve_dau": "Ai về Bình Định mà coi",
+   "nghia": "Bình Định là đất võ, con gái cũng giỏi võ.",
+   "ghi_chu": "Có bản chép \"Con gái Bình Định múa roi đi quyền\".",
+   "di_ban": true
+  },
+  {
+   "id": "cd075",
+   "loai": "ca-dao",
+   "chu_de": "que-huong",
+   "cau": "Thương em anh cũng muốn vô\nSợ truông nhà Hồ, sợ phá Tam Giang.",
+   "ve_dau": "Thương em anh cũng muốn vô",
+   "nghia": "Đường vào phương Nam xưa nhiều chỗ hiểm trở."
+  },
+  {
+   "id": "cd076",
+   "loai": "ca-dao",
+   "chu_de": "tinh-yeu",
+   "cau": "Thuyền về có nhớ bến chăng\nBến thì một dạ khăng khăng đợi thuyền.",
+   "ve_dau": "Thuyền về có nhớ bến chăng",
+   "nghia": "Người ở lại một lòng chờ người đi xa."
+  },
+  {
+   "id": "cd077",
+   "loai": "ca-dao",
+   "chu_de": "tinh-yeu",
+   "cau": "Qua đình ngả nón trông đình\nĐình bao nhiêu ngói thương mình bấy nhiêu.",
+   "ve_dau": "Qua đình ngả nón trông đình",
+   "nghia": "Thương nhiều như ngói trên mái đình."
+  },
+  {
+   "id": "cd078",
+   "loai": "ca-dao",
+   "chu_de": "tinh-yeu",
+   "cau": "Trúc xinh trúc mọc đầu đình\nEm xinh em đứng một mình cũng xinh.",
+   "ve_dau": "Trúc xinh trúc mọc đầu đình",
+   "nghia": "Khen cô gái đẹp, đứng đâu cũng đẹp.",
+   "ghi_chu": "Đây là lời dân ca quan họ, có nhiều câu nối dài.",
+   "di_ban": true
+  },
+  {
+   "id": "cd079",
+   "loai": "ca-dao",
+   "chu_de": "tinh-yeu",
+   "cau": "Ước gì sông rộng một gang\nBắc cầu dải yếm để chàng sang chơi.",
+   "ve_dau": "Ước gì sông rộng một gang",
+   "nghia": "Cô gái mong gần được người mình thương."
+  },
+  {
+   "id": "cd080",
+   "loai": "ca-dao",
+   "chu_de": "tinh-yeu",
+   "cau": "Yêu nhau tam tứ núi cũng trèo\nThất bát sông cũng lội, tam thập lục đèo cũng qua.",
+   "ve_dau": "Yêu nhau tam tứ núi cũng trèo",
+   "nghia": "Vì yêu thì đường xa khó mấy cũng vượt."
+  },
+  {
+   "id": "cd081",
+   "loai": "ca-dao",
+   "chu_de": "tinh-yeu",
+   "cau": "Muối ba năm muối đang còn mặn\nGừng chín tháng gừng hãy còn cay\nĐôi ta nghĩa nặng tình dày\nCó xa nhau đi nữa cũng ba vạn sáu ngàn ngày mới xa.",
+   "ve_dau": "Muối ba năm muối đang còn mặn\nGừng chín tháng gừng hãy còn cay",
+   "nghia": "Tình nghĩa vợ chồng bền suốt đời.",
+   "ghi_chu": "Lời câu này có nhiều bản khác nhau ở từng chữ.",
+   "di_ban": true
+  },
+  {
+   "id": "cd082",
+   "loai": "ca-dao",
+   "chu_de": "tinh-yeu",
+   "cau": "Tay bưng chén muối đĩa gừng\nGừng cay muối mặn xin đừng quên nhau.",
+   "ve_dau": "Tay bưng chén muối đĩa gừng",
+   "nghia": "Dặn nhau giữ tình nghĩa dù có khó khăn."
+  },
+  {
+   "id": "cd083",
+   "loai": "ca-dao",
+   "chu_de": "gia-dinh",
+   "cau": "Râu tôm nấu với ruột bầu\nChồng chan vợ húp gật đầu khen ngon.",
+   "ve_dau": "Râu tôm nấu với ruột bầu",
+   "nghia": "Vợ chồng thương nhau thì bữa nghèo cũng ngon."
+  },
+  {
+   "id": "cd084",
+   "loai": "tuc-ngu",
+   "chu_de": "gia-dinh",
+   "cau": "Thuận vợ thuận chồng tát biển Đông cũng cạn.",
+   "ve_dau": "Thuận vợ thuận chồng",
+   "nghia": "Vợ chồng đồng lòng thì việc gì cũng làm được."
+  },
+  {
+   "id": "cd085",
+   "loai": "ca-dao",
+   "chu_de": "gia-dinh",
+   "cau": "Ngó lên nuộc lạt mái nhà\nBao nhiêu nuộc lạt nhớ ông bà bấy nhiêu.",
+   "ve_dau": "Ngó lên nuộc lạt mái nhà",
+   "nghia": "Nhớ ơn ông bà nhiều như lạt buộc mái nhà."
+  },
+  {
+   "id": "cd086",
+   "loai": "ca-dao",
+   "chu_de": "gia-dinh",
+   "cau": "Mẹ già như chuối ba hương\nNhư xôi nếp mật, như đường mía lau.",
+   "ve_dau": "Mẹ già như chuối ba hương",
+   "nghia": "Mẹ già quý như những thứ ngon ngọt nhất."
+  },
+  {
+   "id": "cd087",
+   "loai": "ca-dao",
+   "chu_de": "gia-dinh",
+   "cau": "Chiều chiều ra đứng ngõ sau\nTrông về quê mẹ ruột đau chín chiều.",
+   "ve_dau": "Chiều chiều ra đứng ngõ sau",
+   "nghia": "Con gái lấy chồng xa nhớ mẹ."
+  },
+  {
+   "id": "cd088",
+   "loai": "ca-dao",
+   "chu_de": "gia-dinh",
+   "cau": "Ơn cha nặng lắm ai ơi\nNghĩa mẹ bằng trời chín tháng cưu mang.",
+   "ve_dau": "Ơn cha nặng lắm ai ơi",
+   "nghia": "Công ơn cha mẹ rất lớn."
+  },
+  {
+   "id": "cd089",
+   "loai": "ca-dao",
+   "chu_de": "tinh-yeu",
+   "cau": "Đêm qua ra đứng bờ ao\nTrông cá cá lặn, trông sao sao mờ.",
+   "ve_dau": "Đêm qua ra đứng bờ ao",
+   "nghia": "Nhớ người thương mà buồn, nhìn gì cũng không thấy.",
+   "ghi_chu": "Câu này còn mấy dòng nối dài.",
+   "di_ban": true
+  },
+  {
+   "id": "cd090",
+   "loai": "ca-dao",
+   "chu_de": "tinh-yeu",
+   "cau": "Hôm qua tát nước đầu đình\nBỏ quên cái áo trên cành hoa sen\nEm được thì cho anh xin\nHay là em để làm tin trong nhà.",
+   "ve_dau": "Hôm qua tát nước đầu đình\nBỏ quên cái áo trên cành hoa sen",
+   "nghia": "Chàng trai mượn cớ cái áo để làm quen."
+  },
+  {
+   "id": "cd091",
+   "loai": "ca-dao",
+   "chu_de": "tinh-yeu",
+   "cau": "Trèo lên cây bưởi hái hoa\nBước xuống vườn cà hái nụ tầm xuân.",
+   "ve_dau": "Trèo lên cây bưởi hái hoa",
+   "nghia": "Mở đầu một bài ca dao kể chuyện tình lỡ dở.",
+   "ghi_chu": "Bài này dài, ở đây chỉ chép hai dòng đầu.",
+   "di_ban": true
+  },
+  {
+   "id": "cd092",
+   "loai": "ca-dao",
+   "chu_de": "tinh-yeu",
+   "cau": "Hỡi cô tát nước bên đàng\nSao cô múc ánh trăng vàng đổ đi?",
+   "ve_dau": "Hỡi cô tát nước bên đàng",
+   "nghia": "Chàng trai trêu cô gái tát nước dưới trăng."
+  },
+  {
+   "id": "cd093",
+   "loai": "ca-dao",
+   "chu_de": "tinh-yeu",
+   "cau": "Nhớ ai như nhớ thuốc lào\nĐã chôn điếu xuống lại đào điếu lên.",
+   "ve_dau": "Nhớ ai như nhớ thuốc lào",
+   "nghia": "Nhớ người thương mà không bỏ được."
+  },
+  {
+   "id": "cd094",
+   "loai": "ca-dao",
+   "chu_de": "than-phan",
+   "cau": "Thân em như tấm lụa đào\nPhất phơ giữa chợ biết vào tay ai.",
+   "ve_dau": "Thân em như tấm lụa đào",
+   "nghia": "Người con gái xưa không tự quyết được đời mình."
+  },
+  {
+   "id": "cd095",
+   "loai": "ca-dao",
+   "chu_de": "than-phan",
+   "cau": "Thân em như hạt mưa sa\nHạt vào đài các, hạt ra ruộng cày.",
+   "ve_dau": "Thân em như hạt mưa sa",
+   "nghia": "Số phận người con gái xưa may rủi.",
+   "ghi_chu": "Có bản chép \"Hạt vào đài các, hạt ra ruộng cày\", có bản \"Hạt rơi xuống giếng, hạt vào vườn hoa\".",
+   "di_ban": true
+  },
+  {
+   "id": "cd096",
+   "loai": "ca-dao",
+   "chu_de": "than-phan",
+   "cau": "Thương thay thân phận con tằm\nKiếm ăn được mấy phải nằm nhả tơ.",
+   "ve_dau": "Thương thay thân phận con tằm",
+   "nghia": "Người lao động khổ, làm nhiều mà hưởng ít."
+  },
+  {
+   "id": "cd097",
+   "loai": "ca-dao",
+   "chu_de": "than-phan",
+   "cau": "Cái cò lặn lội bờ sông\nGánh gạo đưa chồng tiếng khóc nỉ non.",
+   "ve_dau": "Cái cò lặn lội bờ sông",
+   "nghia": "Người vợ tần tảo, vất vả vì chồng."
+  },
+  {
+   "id": "cd098",
+   "loai": "ca-dao",
+   "chu_de": "than-phan",
+   "cau": "Con cò mà đi ăn đêm\nĐậu phải cành mềm lộn cổ xuống ao.",
+   "ve_dau": "Con cò mà đi ăn đêm",
+   "nghia": "Thân phận người nghèo vất vả, gặp nhiều rủi ro.",
+   "ghi_chu": "Bài này còn hai dòng nối tiếp.",
+   "di_ban": true
+  },
+  {
+   "id": "cd099",
+   "loai": "ca-dao",
+   "chu_de": "cham-biem",
+   "cau": "Con mèo mà trèo cây cau\nHỏi thăm chú chuột đi đâu vắng nhà\nChú chuột đi chợ đường xa\nMua mắm mua muối giỗ cha con mèo.",
+   "ve_dau": "Con mèo mà trèo cây cau\nHỏi thăm chú chuột đi đâu vắng nhà",
+   "nghia": "Chế giễu kẻ giả nhân giả nghĩa."
+  },
+  {
+   "id": "cd100",
+   "loai": "ca-dao",
+   "chu_de": "cham-biem",
+   "cau": "Cười người chớ vội cười lâu\nCười người hôm trước hôm sau người cười.",
+   "ve_dau": "Cười người chớ vội cười lâu",
+   "nghia": "Đừng chê cười người khác, mình cũng có lúc như vậy."
+  },
+  {
+   "id": "cd101",
+   "loai": "ca-dao",
+   "chu_de": "cham-biem",
+   "cau": "Con ơi nhớ lấy câu này\nCướp đêm là giặc, cướp ngày là quan.",
+   "ve_dau": "Con ơi nhớ lấy câu này",
+   "nghia": "Phê phán quan lại tham nhũng thời xưa."
+  },
+  {
+   "id": "cd102",
+   "loai": "ca-dao",
+   "chu_de": "cham-biem",
+   "cau": "Thằng Bờm có cái quạt mai\nPhú ông xin đổi ba bò chín trâu.",
+   "ve_dau": "Thằng Bờm có cái quạt mai",
+   "nghia": "Mở đầu bài ca dao vui về anh Bờm không ham của.",
+   "ghi_chu": "Bài này dài, ở đây chỉ chép hai dòng đầu.",
+   "di_ban": true
+  },
+  {
+   "id": "cd103",
+   "loai": "tuc-ngu",
+   "chu_de": "cham-biem",
+   "cau": "Ếch ngồi đáy giếng.",
+   "ve_dau": "Ếch ngồi",
+   "nghia": "Người hiểu biết hẹp mà tưởng mình biết nhiều."
+  },
+  {
+   "id": "cd104",
+   "loai": "tuc-ngu",
+   "chu_de": "cham-biem",
+   "cau": "Nước đổ đầu vịt.",
+   "ve_dau": "Nước đổ",
+   "nghia": "Nói mãi mà người nghe không tiếp thu."
+  },
+  {
+   "id": "cd105",
+   "loai": "tuc-ngu",
+   "chu_de": "cham-biem",
+   "cau": "Đàn gảy tai trâu.",
+   "ve_dau": "Đàn gảy",
+   "nghia": "Nói điều hay với người không hiểu thì phí công."
+  },
+  {
+   "id": "cd106",
+   "loai": "tuc-ngu",
+   "chu_de": "cham-biem",
+   "cau": "Vỏ quýt dày có móng tay nhọn.",
+   "ve_dau": "Vỏ quýt dày",
+   "nghia": "Kẻ ranh ma sẽ gặp người cao tay hơn."
+  },
+  {
+   "id": "cd107",
+   "loai": "tuc-ngu",
+   "chu_de": "cham-biem",
+   "cau": "Ném đá giấu tay.",
+   "ve_dau": "Ném đá",
+   "nghia": "Làm hại người mà giấu mặt."
+  },
+  {
+   "id": "cd108",
+   "loai": "tuc-ngu",
+   "chu_de": "cham-biem",
+   "cau": "Vạch áo cho người xem lưng.",
+   "ve_dau": "Vạch áo",
+   "nghia": "Tự đem chuyện xấu trong nhà kể cho người ngoài."
+  },
+  {
+   "id": "cd109",
+   "loai": "tuc-ngu",
+   "chu_de": "cham-biem",
+   "cau": "Có mới nới cũ.",
+   "ve_dau": "Có mới",
+   "nghia": "Có cái mới thì bỏ bê cái cũ."
+  },
+  {
+   "id": "cd110",
+   "loai": "tuc-ngu",
+   "chu_de": "cham-biem",
+   "cau": "Ăn cháo đá bát.",
+   "ve_dau": "Ăn cháo",
+   "nghia": "Được giúp rồi quay lại phản bội."
+  },
+  {
+   "id": "cd111",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Mất bò mới lo làm chuồng.",
+   "ve_dau": "Mất bò",
+   "nghia": "Có chuyện rồi mới lo phòng thì đã muộn."
+  },
+  {
+   "id": "cd112",
+   "loai": "tuc-ngu",
+   "chu_de": "thuong-nguoi",
+   "cau": "Một miếng khi đói bằng một gói khi no.",
+   "ve_dau": "Một miếng khi đói",
+   "nghia": "Giúp đúng lúc khó khăn quý hơn cho nhiều lúc dư."
+  },
+  {
+   "id": "cd113",
+   "loai": "tuc-ngu",
+   "chu_de": "an-uong",
+   "cau": "Ăn trông nồi, ngồi trông hướng.",
+   "ve_dau": "Ăn trông nồi,",
+   "nghia": "Ăn uống, đi đứng phải ý tứ."
+  },
+  {
+   "id": "cd114",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Lời chào cao hơn mâm cỗ.",
+   "ve_dau": "Lời chào",
+   "nghia": "Lời chào hỏi lịch sự quý hơn mâm cỗ."
+  },
+  {
+   "id": "cd115",
+   "loai": "tuc-ngu",
+   "chu_de": "an-uong",
+   "cau": "Có thực mới vực được đạo.",
+   "ve_dau": "Có thực",
+   "nghia": "Phải đủ ăn mới lo được việc lớn."
+  },
+  {
+   "id": "cd116",
+   "loai": "tuc-ngu",
+   "chu_de": "an-uong",
+   "cau": "Cơm tẻ là mẹ ruột.",
+   "ve_dau": "Cơm tẻ",
+   "nghia": "Cơm gạo tẻ là món chính nuôi sống người."
+  },
+  {
+   "id": "cd117",
+   "loai": "tuc-ngu",
+   "chu_de": "an-uong",
+   "cau": "Ăn ít no lâu, ăn nhiều chóng đau.",
+   "ve_dau": "Ăn ít no lâu,",
+   "nghia": "Ăn vừa phải thì khỏe."
+  },
+  {
+   "id": "cd118",
+   "loai": "tuc-ngu",
+   "chu_de": "an-uong",
+   "cau": "Ăn vóc học hay.",
+   "ve_dau": "Ăn vóc",
+   "nghia": "Ăn thì bổ người, học thì giỏi thêm."
+  },
+  {
+   "id": "cd119",
+   "loai": "tuc-ngu",
+   "chu_de": "hoc-hanh",
+   "cau": "Trăm nghe không bằng một thấy.",
+   "ve_dau": "Trăm nghe",
+   "nghia": "Tận mắt thấy thì chắc hơn nghe kể."
+  },
+  {
+   "id": "cd120",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Sai một li, đi một dặm.",
+   "ve_dau": "Sai một li,",
+   "nghia": "Sai sót nhỏ có thể gây hậu quả lớn."
+  },
+  {
+   "id": "cd121",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Cẩn tắc vô áy náy.",
+   "ve_dau": "Cẩn tắc",
+   "nghia": "Cẩn thận thì khỏi phải lo."
+  },
+  {
+   "id": "cd122",
+   "loai": "tuc-ngu",
+   "chu_de": "doan-ket",
+   "cau": "Bán anh em xa, mua láng giềng gần.",
+   "ve_dau": "Bán anh em xa,",
+   "nghia": "Hàng xóm gần giúp được lúc cần hơn họ hàng ở xa."
+  },
+  {
+   "id": "cd123",
+   "loai": "tuc-ngu",
+   "chu_de": "doan-ket",
+   "cau": "Tối lửa tắt đèn có nhau.",
+   "ve_dau": "Tối lửa tắt đèn",
+   "nghia": "Lúc hoạn nạn thì có nhau."
+  },
+  {
+   "id": "cd124",
+   "loai": "tuc-ngu",
+   "chu_de": "doan-ket",
+   "cau": "Nước xa không cứu được lửa gần.",
+   "ve_dau": "Nước xa",
+   "nghia": "Sự giúp đỡ ở xa không kịp lúc nguy."
+  },
+  {
+   "id": "cd125",
+   "loai": "tuc-ngu",
+   "chu_de": "doan-ket",
+   "cau": "Góp gió thành bão.",
+   "ve_dau": "Góp gió",
+   "nghia": "Nhiều cái nhỏ gộp lại thành sức lớn."
+  },
+  {
+   "id": "cd126",
+   "loai": "tuc-ngu",
+   "chu_de": "gia-dinh",
+   "cau": "Chị ngã em nâng.",
+   "ve_dau": "Chị ngã",
+   "nghia": "Anh chị em đỡ đần nhau."
+  },
+  {
+   "id": "cd127",
+   "loai": "ca-dao",
+   "chu_de": "gia-dinh",
+   "cau": "Khôn ngoan đối đáp người ngoài\nGà cùng một mẹ chớ hoài đá nhau.",
+   "ve_dau": "Khôn ngoan đối đáp người ngoài",
+   "nghia": "Anh em một nhà đừng tranh giành, hại nhau."
+  },
+  {
+   "id": "cd128",
+   "loai": "tuc-ngu",
+   "chu_de": "gia-dinh",
+   "cau": "Con hơn cha là nhà có phúc.",
+   "ve_dau": "Con hơn cha",
+   "nghia": "Con giỏi hơn cha là điều mừng."
+  },
+  {
+   "id": "cd129",
+   "loai": "tuc-ngu",
+   "chu_de": "gia-dinh",
+   "cau": "Tre già măng mọc.",
+   "ve_dau": "Tre già",
+   "nghia": "Lớp trước già đi thì lớp sau thay thế."
+  },
+  {
+   "id": "cd130",
+   "loai": "tuc-ngu",
+   "chu_de": "gia-dinh",
+   "cau": "Đời cha ăn mặn, đời con khát nước.",
+   "ve_dau": "Đời cha ăn mặn,",
+   "nghia": "Cha mẹ làm điều xấu thì con cháu chịu hậu quả."
+  },
+  {
+   "id": "cd131",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Ăn ngay nói thật, mọi tật mọi lành.",
+   "ve_dau": "Ăn ngay nói thật,",
+   "nghia": "Sống thật thà thì tránh được rắc rối."
+  },
+  {
+   "id": "cd132",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Biết thì thưa thốt, không biết thì dựa cột mà nghe.",
+   "ve_dau": "Biết thì thưa thốt,",
+   "nghia": "Không biết thì im lặng mà nghe."
+  },
+  {
+   "id": "cd133",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Nói hay hơn hay nói.",
+   "ve_dau": "Nói hay",
+   "nghia": "Nói ít mà hay hơn nói nhiều."
+  },
+  {
+   "id": "cd134",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Chớ thấy sóng cả mà ngã tay chèo.",
+   "ve_dau": "Chớ thấy sóng cả",
+   "nghia": "Gặp khó khăn đừng nản chí."
+  },
+  {
+   "id": "cd135",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Con giun xéo lắm cũng quằn.",
+   "ve_dau": "Con giun xéo lắm",
+   "nghia": "Bị dồn ép quá thì người hiền cũng chống lại."
+  },
+  {
+   "id": "cd136",
+   "loai": "tuc-ngu",
+   "chu_de": "cham-biem",
+   "cau": "Trứng khôn hơn vịt.",
+   "ve_dau": "Trứng",
+   "nghia": "Kẻ non nớt mà muốn dạy người từng trải."
+  },
+  {
+   "id": "cd137",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Hữu xạ tự nhiên hương.",
+   "ve_dau": "Hữu xạ",
+   "nghia": "Người có tài thì tự nhiên được biết đến."
+  },
+  {
+   "id": "cd138",
+   "loai": "tuc-ngu",
+   "chu_de": "que-huong",
+   "cau": "Rừng vàng biển bạc.",
+   "ve_dau": "Rừng vàng",
+   "nghia": "Đất nước giàu tài nguyên."
+  },
+  {
+   "id": "cd139",
+   "loai": "tuc-ngu",
+   "chu_de": "que-huong",
+   "cau": "Đất lành chim đậu.",
+   "ve_dau": "Đất lành",
+   "nghia": "Nơi tốt thì người tìm đến."
+  },
+  {
+   "id": "cd140",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Một sự bất tín, vạn sự bất tin.",
+   "ve_dau": "Một sự bất tín,",
+   "nghia": "Một lần thất hứa thì mất lòng tin mãi."
+  },
+  {
+   "id": "cd141",
+   "loai": "tuc-ngu",
+   "chu_de": "que-huong",
+   "cau": "Giặc đến nhà, đàn bà cũng đánh.",
+   "ve_dau": "Giặc đến nhà,",
+   "nghia": "Khi nước có giặc thì ai cũng ra sức đánh."
+  },
+  {
+   "id": "cd142",
+   "loai": "tuc-ngu",
+   "chu_de": "hoc-hanh",
+   "cau": "Nhất tự vi sư, bán tự vi sư.",
+   "ve_dau": "Nhất tự vi sư,",
+   "nghia": "Dạy một chữ hay nửa chữ cũng là thầy."
+  },
+  {
+   "id": "cd143",
+   "loai": "tuc-ngu",
+   "chu_de": "dao-duc",
+   "cau": "Người ta là hoa đất.",
+   "ve_dau": "Người ta",
+   "nghia": "Con người là thứ quý nhất của đất trời."
+  },
+  {
+   "id": "cd144",
+   "loai": "ca-dao",
+   "chu_de": "dao-duc",
+   "cau": "Làm trai cho đáng nên trai\nXuống đông đông tĩnh, lên đoài đoài yên.",
+   "ve_dau": "Làm trai cho đáng nên trai",
+   "nghia": "Người con trai phải làm được việc lớn, đi đâu yên đó."
+  },
+  {
+   "id": "cd145",
+   "loai": "ca-dao",
+   "chu_de": "dao-duc",
+   "cau": "Ai ơi chớ vội cười nhau\nNgẫm mình cho tỏ trước sau hãy cười.",
+   "ve_dau": "Ai ơi chớ vội cười nhau",
+   "nghia": "Xét mình trước khi chê người."
+  },
+  {
+   "id": "cd146",
+   "loai": "ca-dao",
+   "chu_de": "gia-dinh",
+   "cau": "Đố ai đếm được lá rừng\nĐố ai đếm được mấy tầng trời cao\nĐố ai đếm được vì sao\nĐố ai đếm được công lao mẹ thầy.",
+   "ve_dau": "Đố ai đếm được lá rừng\nĐố ai đếm được mấy tầng trời cao",
+   "nghia": "Công cha mẹ không đếm hết được. \"Mẹ thầy\" là mẹ và cha."
+  },
+  {
+   "id": "cd147",
+   "loai": "ca-dao",
+   "chu_de": "que-huong",
+   "cau": "Ví dầu cầu ván đóng đinh\nCầu tre lắt lẻo gập ghềnh khó đi.",
+   "ve_dau": "Ví dầu cầu ván đóng đinh",
+   "nghia": "Cầu tre miền quê khó đi, mở đầu một câu hò ru con Nam Bộ.",
+   "ghi_chu": "Câu này có nhiều bản nối dài.",
+   "di_ban": true
+  },
+  {
+   "id": "cd148",
+   "loai": "dong-dao",
+   "chu_de": "tre-em",
+   "cau": "Bà còng đi chợ trời mưa\nCái tôm cái tép đi đưa bà còng.",
+   "ve_dau": "Bà còng đi chợ trời mưa",
+   "nghia": "Đồng dao vui cho trẻ nhỏ.",
+   "ghi_chu": "Bài này còn nhiều dòng nối tiếp.",
+   "di_ban": true
+  },
+  {
+   "id": "cd149",
+   "loai": "dong-dao",
+   "chu_de": "tre-em",
+   "cau": "Con kiến mà leo cành đa\nLeo phải cành cụt leo ra leo vào.",
+   "ve_dau": "Con kiến mà leo cành đa",
+   "nghia": "Đồng dao vui, dùng điệp từ cho trẻ dễ nhớ."
+  },
+  {
+   "id": "cd150",
+   "loai": "dong-dao",
+   "chu_de": "tre-em",
+   "cau": "Dung dăng dung dẻ\nDắt trẻ đi chơi.",
+   "ve_dau": "Dung dăng dung dẻ",
+   "nghia": "Đồng dao trẻ em vừa hát vừa nắm tay đi chơi.",
+   "ghi_chu": "Bài này còn nhiều dòng nối tiếp.",
+   "di_ban": true
+  },
+  {
+   "id": "cd151",
+   "loai": "dong-dao",
+   "chu_de": "tre-em",
+   "cau": "Nu na nu nống\nCái bống nằm trong.",
+   "ve_dau": "Nu na nu nống",
+   "nghia": "Đồng dao trẻ em vừa hát vừa chơi trò đếm chân.",
+   "ghi_chu": "Bài này còn nhiều dòng nối tiếp, mỗi vùng hát một khác.",
+   "di_ban": true
+  },
+  {
+   "id": "cd152",
+   "loai": "ca-dao",
+   "chu_de": "an-uong",
+   "cau": "Thịt mỡ, dưa hành, câu đối đỏ\nCây nêu, tràng pháo, bánh chưng xanh.",
+   "ve_dau": "Thịt mỡ, dưa hành, câu đối đỏ",
+   "nghia": "Những món và đồ không thể thiếu ngày Tết xưa.",
+   "ghi_chu": "Đây là câu đối Tết dân gian, nhiều người nói là của Nguyễn Khuyến nhưng chưa rõ.",
+   "di_ban": true
+  }
+ ]
+}
