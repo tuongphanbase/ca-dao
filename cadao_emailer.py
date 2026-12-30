@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
-"""Gửi một câu ca dao, tục ngữ mỗi sáng.
+"""Một câu ca dao, tục ngữ mỗi sáng.
 
-    python cadao_emailer.py generate   # soạn email vào thư mục email/
-    python cadao_emailer.py send       # gửi qua Gmail (cần GMAIL_ADDRESS,
+    python cadao_emailer.py digest     # lưu câu hôm nay vào docs/digest.json cho bản tin
+                                       # sáng của emailer-dashboard (workflow chạy lệnh này)
+    python cadao_emailer.py generate   # soạn email riêng vào thư mục email/
+    python cadao_emailer.py send       # gửi email riêng qua Gmail (cần GMAIL_ADDRESS,
                                        # GMAIL_APP_PASSWORD, CA_DAO_RECIPIENT)
+
+Từ 30/12/2026 bot không gửi email riêng nữa: câu hôm nay nằm trong email
+"Tổng hợp buổi sáng" của emailer-dashboard. generate/send vẫn còn để gửi tay.
 
 Câu được chọn theo ngày (giờ Việt Nam), cùng cách với trang web, nên email
 và mục "Câu hôm nay" trên trang luôn là một câu.
@@ -81,6 +86,34 @@ def cmd_generate(now=None):
     return mail
 
 
+def digest_section(data, day):
+    """Câu hôm nay cho email tổng hợp buổi sáng (botkit.save_digest)."""
+    m = cadao.cau_hom_nay(data["cau"], day)
+    kind, topic = data["loai"][m["loai"]], data["chu_de"][m["chu_de"]]
+    nfc = lambda v: unicodedata.normalize("NFC", v)
+    small = [f"{kind} · {topic}"]
+    if m.get("nghia"):
+        small.append(f"Nghĩa: {m['nghia']}")
+    if m.get("ghi_chu"):
+        small.append(f"Dị bản: {m['ghi_chu']}")
+    return {"id": m["id"],
+            "blocks": [{"type": "lines", "size": "large", "lines": [nfc(m["cau"])]},
+                       {"type": "lines", "lines": [nfc(x) for x in small]}],
+            "text": [nfc(x) for x in m["cau"].split("\n") + small],
+            "link": ("Chơi đoán vế sau", f"{SITE_URL}doan.html?id={m['id']}")}
+
+
+def cmd_digest(now=None):
+    """Lưu câu hôm nay vào docs/digest.json; email tổng hợp buổi sáng đọc tệp này."""
+    day = today(now)
+    part = digest_section(cadao.load(), day)
+    botkit.save_digest(blocks=part["blocks"], text=part["text"], link=part["link"],
+                       path=os.path.join(HERE, botkit.DIGEST_FILE))
+    botkit.mark_daily_done()
+    print(f"{day}: {part['id']} saved to {botkit.DIGEST_FILE}")
+    return part
+
+
 def cmd_send():
     sender, password, recipient = botkit.require_env("GMAIL_ADDRESS", "GMAIL_APP_PASSWORD", "CA_DAO_RECIPIENT")
     draft = botkit.read_draft(EMAIL_DIR)
@@ -100,10 +133,11 @@ def cmd_send():
 
 
 def main(argv):
-    if len(argv) != 2 or argv[1] not in ("generate", "send"):
+    commands = {"digest": cmd_digest, "generate": cmd_generate, "send": cmd_send}
+    if len(argv) != 2 or argv[1] not in commands:
         print(__doc__)
         return 2
-    cmd_generate() if argv[1] == "generate" else cmd_send()
+    commands[argv[1]]()
     return 0
 
 

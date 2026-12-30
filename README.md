@@ -1,7 +1,7 @@
 # Ca dao tục ngữ
 
 Trang tra cứu ca dao, tục ngữ, đồng dao theo chủ đề, trò **đoán vế sau** chơi được
-trên Kindle, và bot gửi một câu mỗi sáng qua email.
+trên Kindle, và mỗi sáng một câu vào email tổng hợp buổi sáng.
 
 - Trang: https://tuongphanbase.github.io/ca-dao/
 - Trò chơi: https://tuongphanbase.github.io/ca-dao/doan.html
@@ -20,24 +20,20 @@ chữ nào khác bản bạn biết, sửa trong `data/cadao.json` hoặc thêm 
 Sửa dữ liệu xong thì chạy `python tools/build_data.py` để tạo lại `data.js`
 (trang đọc `data.js` để chạy được cả trên Kindle và khi mở file trực tiếp).
 
-## Bot email
+## Bot ca dao buổi sáng
 
-`.github/workflows/send-ca-dao.yml` chạy vài lượt mỗi sáng; lượt đầu tiên từ 6:00 giờ
-Việt Nam gửi email, các lượt sau trong ngày bỏ qua (`state/daily_done.json`).
-Câu trong email là "Câu hôm nay" trên trang (cùng công thức trong `cadao.py` và `lib.js`).
+`.github/workflows/send-ca-dao.yml` chạy vài lượt mỗi sáng; lượt đầu tiên từ 5:00 giờ
+Việt Nam lưu câu hôm nay vào `docs/digest.json`, các lượt sau trong ngày bỏ qua
+(`state/daily_done.json`). Câu này là "Câu hôm nay" trên trang (cùng công thức trong
+`cadao.py` và `lib.js`).
 
-Cần thêm 3 secrets ở **Settings → Secrets and variables → Actions**:
-
-| Secret | Giá trị |
-| --- | --- |
-| `GMAIL_ADDRESS` | địa chỉ Gmail gửi |
-| `GMAIL_APP_PASSWORD` | mật khẩu ứng dụng của Gmail đó |
-| `CA_DAO_RECIPIENT` | người nhận, nhiều địa chỉ thì cách nhau bằng dấu phẩy |
-
-Chưa có secrets thì workflow vẫn chạy xanh, chỉ cảnh báo là chưa gửi.
+Từ 30/12/2026 bot không gửi email riêng nữa: email "Tổng hợp buổi sáng" của
+`tuongphanbase/emailer-dashboard` (từ 7:00) đọc `docs/digest.json` và có mục "Ca dao hôm nay".
+Muốn gửi email riêng bằng tay thì chạy `python cadao_emailer.py generate` rồi `send`, cần
+`GMAIL_ADDRESS`, `GMAIL_APP_PASSWORD` và `CA_DAO_RECIPIENT`.
 
 `botkit.py` là bản sao từ `tuongphanbase/emailer-dashboard`; đừng sửa tay, sửa bản gốc
-rồi chạy `python tools/sync_botkit.py .. --add ca-dao` ở emailer-dashboard.
+rồi chạy `python tools/sync_botkit.py ..` ở emailer-dashboard.
 
 ## Test
 

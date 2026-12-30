@@ -81,6 +81,24 @@ class EmailTest(unittest.TestCase):
             self.assertNotIn("Georgia", mail["html"], "Georgia trên Windows thiếu chữ hai dấu (ấ, ồ...)")
             self.assertIn("Times New Roman", mail["html"])
 
+    def test_digest_saves_todays_saying(self):
+        tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, tmp)
+        now = datetime.datetime(2026, 12, 30, 5, 10, tzinfo=cadao_emailer.TZ)
+        cwd = os.getcwd()
+        os.chdir(tmp)  # mark_daily_done writes state/daily_done.json here
+        self.addCleanup(os.chdir, cwd)
+        with mock.patch.object(cadao_emailer, "HERE", tmp):
+            part = cadao_emailer.cmd_digest(now)
+        item = cadao.cau_hom_nay(cadao.load()["cau"], now.date())
+        with open(os.path.join(tmp, "docs", "digest.json"), encoding="utf-8") as f:
+            saved = json.load(f)
+        self.assertEqual(saved["blocks"][0]["lines"], [item["cau"]])
+        self.assertEqual(saved["blocks"][0]["size"], "large")
+        self.assertIn("doan.html?id=" + item["id"], saved["link"][1])
+        self.assertEqual(part["id"], item["id"])
+        self.assertTrue(os.path.exists(os.path.join(tmp, "state", "daily_done.json")))
+
     def test_send_without_secrets_exits(self):
         with mock.patch.dict(os.environ, {"GMAIL_ADDRESS": "", "GMAIL_APP_PASSWORD": "", "CA_DAO_RECIPIENT": ""}), \
              self.assertRaises(SystemExit):
