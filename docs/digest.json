@@ -1,29 +1,30 @@
 {
-  "generated_at": "2027-01-01T02:35:29+00:00",
+  "generated_at": "2027-01-02T02:33:31+00:00",
   "link": [
     "Chơi đoán vế sau",
-    "https://tuongphanbase.github.io/ca-dao/doan.html?id=cd107"
+    "https://tuongphanbase.github.io/ca-dao/doan.html?id=cd144"
   ],
   "blocks": [
     {
       "type": "lines",
       "size": "large",
       "lines": [
-        "Ném đá giấu tay."
+        "Làm trai cho đáng nên trai\nXuống đông đông tĩnh, lên đoài đoài yên."
       ]
     },
     {
       "type": "lines",
       "lines": [
-        "Tục ngữ · Châm biếm, phê phán",
-        "Nghĩa: Làm hại người mà giấu mặt."
+        "Ca dao · Đạo đức, cách sống",
+        "Nghĩa: Người con trai phải làm được việc lớn, đi đâu yên đó."
       ]
     }
   ],
   "items": [],
   "text": [
-    "Ném đá giấu tay.",
-    "Tục ngữ · Châm biếm, phê phán",
-    "Nghĩa: Làm hại người mà giấu mặt."
+    "Làm trai cho đáng nên trai",
+    "Xuống đông đông tĩnh, lên đoài đoài yên.",
+    "Ca dao · Đạo đức, cách sống",
+    "Nghĩa: Người con trai phải làm được việc lớn, đi đâu yên đó."
   ]
 }
